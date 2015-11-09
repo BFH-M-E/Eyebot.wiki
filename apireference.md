@@ -2,7 +2,7 @@
 
 Hier sind die zum Umgang mit der Eyebot Library hilfreichen Funktionsaufruft aufgeführt.
 
---
+---
 
 ### Benutzerschnittstelle
 
@@ -24,7 +24,7 @@ Hier sind die zum Umgang mit der Eyebot Library hilfreichen Funktionsaufruft auf
 - [[IsTask3Enabled()|IsTask3Enabled]]
 - [[IsTask4Enabled()|IsTask4Enabled]]
 
---
+---
 
 ### Antrieb
 
@@ -41,7 +41,7 @@ Hier sind die zum Umgang mit der Eyebot Library hilfreichen Funktionsaufruft auf
 - [[GetEncoderValueLeft()|GetEncoderValueLeft]]
 - [[GetEncoderValueRight()|GetEncoderValueRight]]
 
---
+---
 
 ### Sensoren
 
@@ -57,7 +57,7 @@ Hier sind die zum Umgang mit der Eyebot Library hilfreichen Funktionsaufruft auf
 - [[GetSrfSideValue()|GetSrfSideValue]]
 - [[GetSrfBackValue()|GetSrfBackValue]]
 
---
+---
 
 ### Hilfsfunktionen
 
