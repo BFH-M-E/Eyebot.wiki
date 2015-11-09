@@ -1,0 +1,1 @@
+[[Home]] | [[Funktionsübersicht|apireference]] | Copyright © 2015 Berner Fachhochschule
