@@ -7,11 +7,11 @@
 
 - [[Antrieb|apireference#antrieb]]
  - [[Motoren|apireference#motoren]]
- - [[Encoder|apireference#srf08-ultraschall-distanzsensoren]]
+ - [[Encoder|apireference#encoder-odometrie]]
 
 - [[Sensoren|apireference#sensoren]]
  - [[Liniensensoren|apireference#liniensensoren]]
- - [[SRF08|apireference#taster--led]]
+ - [[SRF08|apireference#srf08-ultraschall-distanzsensoren]]
 
 - [[Hilfsfunktionen|apireference#hilfsfunktionen]]
  - [[Initialisierung|apireference#initialisierung]]
