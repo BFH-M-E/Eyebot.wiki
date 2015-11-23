@@ -24,7 +24,7 @@ nichts
 
 ### Siehe auch
 
-- [[SetGrabberLiftAngle()|SetGrabberLiftAngle]]
+- [[SetGrabberGrabAngle()|SetGrabberGrabAngle]]
 - [[Funktionsübersicht|apireference]]
 
 _Verbesserungen, Änderungsvorschläge und Feature-Requests können direkt an das Elektrolabor E213 gerichtet werden._
