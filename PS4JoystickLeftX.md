@@ -9,9 +9,9 @@ Das Gampepad wird einmalig mit dem Bluetooth-Dongle gepairt und kann anschliesse
 Die Funktion PS4JoystickLeftX() liefert die Position des linken Joysticks auf der X-Achse zurück.
 
 ### Syntax
-
-PS4JoystickLeftX()
-
+```
+Eyebot.PS4JoystickLeftX()
+```
 
 ### Parameter
 
