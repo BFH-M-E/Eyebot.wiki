@@ -22,7 +22,7 @@ Ist das Gamepad nicht mit dem Eyebot verbunden liefert die Funktion 127 zurück.
 int (`0` bis `255`)
 
 ```
-                                                       
+   Joystick Links X-Achse                                                
             |                            
             |                        
             |                            
