@@ -19,7 +19,8 @@ keine
 
 ### Rückgabewert
 
-Ist das Gamepad nicht mit dem Eyebot verbunden liefert die Funktion 127 zurück. Bei einer Verbindung sind die Rückgabewerte wie folgt:
+Ist das Gamepad nicht mit dem Eyebot verbunden liefert die Funktion 127 zurück. 
+Bei einer Verbindung sind die Rückgabewerte wie folgt:
 
 int (`0` bis `255`)
 
