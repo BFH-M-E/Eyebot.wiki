@@ -9,7 +9,7 @@ Legt den Erhebungswinkel des angeschlossenen Greifer-Plugins fest.
 ### Syntax
 
 ```C++
-Eyebot.SetGrabberLiftAngle(_Winkel_);
+Eyebot.SetGrabberLiftAngle(Winkel);
 ```
 
 ### Parameter
