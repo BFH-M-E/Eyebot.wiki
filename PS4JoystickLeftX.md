@@ -6,6 +6,8 @@ Der rote Roboter hat das Board Arduino Mega ADK verbaut. Der ADK hat im Vergleic
 
 Das Gampepad wird einmalig mit dem Bluetooth-Dongle gepairt und kann anschliessend per Druck auf die PS Taste mit dem Roboter verbunden werden. Kommt eine Verbindung zustande leuchtet die RGB Led auf der Rückseite des Gamepads Blau.
 
+Die Funktion PS4JoystickLeftX() liefert die Position des Linken Joysticks auf der X-Achse zurück.
+
 ### Syntax
 
 PS4JoystickLeftX()
