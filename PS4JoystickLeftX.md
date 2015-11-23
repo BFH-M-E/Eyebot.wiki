@@ -2,11 +2,11 @@
 
 ### Beschreibung
 
-Der rote Roboter hat das Board Arduino Mega ADK verbaut. Der ADK hat im Vergleich zum Arduino Mega zusätzlich einen USB Host-Controller verbaut und erlaubt es mit einem USB Bluetooth-Dongle und einem PlayStation 4 Controller den Eyebot fernzusteuern. 
+Der rote Roboter hat das Board _Arduino Mega ADK_ verbaut. Der ADK hat im Vergleich zum _Arduino Mega_ zusätzlich einen USB Host-Controller verbaut und erlaubt es, mit einem USB Bluetooth-Dongle und einem PlayStation 4 Controller, den Eyebot fernzusteuern. 
 
-Das Gampepad wird einmalig mit dem Bluetooth-Dongle gepairt und kann anschliessend per Druck auf die PS Taste mit dem Roboter verbunden werden. Kommt eine Verbindung zustande leuchtet die RGB Led auf der Rückseite des Gamepads Blau.
+Das Gamepad wird einmalig mit dem Bluetooth-Dongle gepaired und kann anschliessend per Druck auf die PS Taste mit dem Roboter verbunden werden. Kommt eine Verbindung zustande, leuchtet die Led auf der Rückseite des Gamepads Blau.
 
-Die Funktion PS4JoystickLeftX() liefert die Position des linken Joysticks auf der X-Achse zurück.
+Die Funktion `PS4JoystickLeftX()` liefert die Position des linken Joysticks auf der X-Achse zurück.
 
 ### Syntax
 ```
@@ -19,7 +19,7 @@ keine
 
 ### Rückgabewert
 
-Ist das Gamepad nicht mit dem Eyebot verbunden liefert die Funktion 127 zurück. 
+Ist das Gamepad nicht mit dem Eyebot verbunden, liefert die Funktion 127 zurück. 
 Bei einer Verbindung sind die Rückgabewerte wie folgt:
 
 int (`0` bis `255`)
