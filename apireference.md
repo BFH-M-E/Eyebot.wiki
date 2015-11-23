@@ -82,3 +82,12 @@ Hier sind die zum Umgang mit der Eyebot Library hilfreichen Funktionsaufruft auf
 - [[PS4JoystickRightY()|PS4JoystickRightY]]
 
 ---
+
+### Plugins
+
+###### Greifarm
+
+ - [[SetGrabberLiftAngle()|SetGrabberLiftAngle]]
+ - [[SetGrabberGrabAngle()|SetGrabberGrabAngle]]
+
+---
