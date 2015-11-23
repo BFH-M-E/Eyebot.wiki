@@ -59,6 +59,17 @@ Hier sind die zum Umgang mit der Eyebot Library hilfreichen Funktionsaufruft auf
 
 ---
 
+### PS4 Controller
+
+###### Joystick
+
+- [[PS4JoystickLeftX()|PS4JoystickLeftX]]
+- [[PS4JoystickLeftY()|PS4JoystickLeftY]]
+- [[PS4JoystickRightX()|PS4JoystickRightX]]
+- [[PS4JoystickRightY()|PS4JoystickRightY]]
+
+---
+
 ### Hilfsfunktionen
 
 ###### Initialisierung
