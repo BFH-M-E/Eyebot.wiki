@@ -19,3 +19,11 @@
 - [[Hilfsfunktionen|apireference#hilfsfunktionen]]
  - [[Initialisierung|apireference#initialisierung]]
  - [[Energieversorgung|apireference#energieversorgung]]
+
+---
+
+###### Plugins
+
+- [[Greifer Plugin|apireference#greifarm]]
+ - [[SetGrabberLiftAngle|SetGrabberLiftAngle]]
+ - [[SetGrabberGrabAngle|SetGrabberGrabAngle]]
