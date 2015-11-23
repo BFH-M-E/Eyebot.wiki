@@ -9,7 +9,7 @@ Legt den Öffnungswinkel des angeschlossenen Greifer-Plugins fest.
 ### Syntax
 
 ```C++
-Eyebot.SetGrabberGrabAngle(_Winkel_);
+Eyebot.SetGrabberGrabAngle(Winkel);
 ```
 
 ### Parameter
