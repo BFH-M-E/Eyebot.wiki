@@ -4,15 +4,15 @@
 
 Der rote Roboter hat das Board Arduino Mega ADK verbaut. Der ADK hat im Vergleich mit dem Arduino Mega zusätzlich einen USB Host-Controller verbaut. Mit einem PlayStation 4 Controller und einem Bluetooth-Dongle lässt sich der Roboter fernsteuern. 
 ```
-             0                                           
+                                                       
             |                            
-             |                        
+            |                        
             |                            
    0-------127------255     
-           |               
             |               
-           |                           
-          255           
+            |               
+            |                           
+                    
 ```
 ### Syntax
 
