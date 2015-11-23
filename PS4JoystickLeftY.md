@@ -25,7 +25,7 @@ Bei einer Verbindung sind die Rückgabewerte wie folgt:
 int (`0` bis `255`)
 
 ```
-   Joystick Links X-Achse
+   Joystick Links Y-Achse
   
             0                                  
             |                            
