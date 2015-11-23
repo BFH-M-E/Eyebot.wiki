@@ -13,7 +13,7 @@
  - [[Liniensensoren|apireference#liniensensoren]]
  - [[SRF08|apireference#srf08-ultraschall-distanzsensoren]]
 
-- [[PS4 Controller|apireference#PS4 Controller]]
+- [[PS4 Controller|apireference#ps4-controller]]
  - [[Joystick|apireference#joystick]]
 
 - [[Hilfsfunktionen|apireference#hilfsfunktionen]]
