@@ -33,7 +33,7 @@ int (`0` bis `255`)
             |                           
                     
 ```
-Allfällige Mechanische Ungenauigkeiten müssen Softwaremässig korrigiert werden.
+Allfällige mechanische Ungenauigkeiten müssen Softwaremässig korrigiert werden.
 
 ### Siehe auch
 
