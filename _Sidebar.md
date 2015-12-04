@@ -27,3 +27,9 @@
 - [[Greifer Plugin|apireference#greifarm]]
  - [[SetGrabberLiftAngle|SetGrabberLiftAngle]]
  - [[SetGrabberGrabAngle|SetGrabberGrabAngle]]
+
+- [[Laser Plugin|apireference#laser]]
+ - [[SetLaserPanAngle|SetLaserPanAngle]]
+ - [[SetLaserTiltAngle|SetLaserTiltAngle]]
+ - [[EnableLaser|EnableLaser]]
+ - [[DisableLaser|DisableLaser]]
