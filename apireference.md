@@ -90,4 +90,11 @@ Hier sind die zum Umgang mit der Eyebot Library hilfreichen Funktionsaufruft auf
  - [[SetGrabberLiftAngle()|SetGrabberLiftAngle]]
  - [[SetGrabberGrabAngle()|SetGrabberGrabAngle]]
 
+###### Laser
+
+ - [[SetLaserPanAngle()|SetLaserPanAngle]]
+ - [[SetLaserTiltAngle()|SetLaserTiltAngle]]
+ - [[EnableLaser()|EnableLaser]]
+ - [[DisableLaser()|DisableLaser]]
+
 ---
